@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gołębiowe centrum gier</title>
+<meta name="claude:search" content="Gołębiowe centrum gier: strona startowa po polsku z dwoma dużymi kafelkami, gołębiowym saperem i gołębiowym pasjansem. Kafelek otwiera grę w nowej karcie. Ma tryb ciemny i jasny oraz układ na telefony.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--tlo:#171a2b;--tekst:#f1f0fa;--cichy:#b9bcd6;--ramka:#3b4063;--saper:#1f5c56;--pasjans:#55397c;--akcent:#ffb4a2;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-motyw="jasny"]{--tlo:#e9ecf6;--tekst:#1d2038;--cichy:#484d70;--ramka:#b9bfdc;--saper:#bfe8dd;--pasjans:#ddcdf6;--akcent:#b9452f;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--tlo);color:var(--tekst);font:500 1.15rem/1.5 Nunito,system-ui,sans-serif;min-height:100vh;padding:1.25rem}
+.gora{display:flex;justify-content:flex-end}
+button{font:800 1.05rem Nunito,system-ui,sans-serif;color:var(--tekst);background:transparent;border:2px solid var(--ramka);border-radius:99px;padding:.65rem 1.2rem;min-height:3rem;cursor:pointer}
+main{max-width:56rem;margin:0 auto;text-align:center}
+.golab{width:8rem;margin-top:1rem}
+h1{font:800 clamp(2.4rem,8vw,4.2rem)/1.1 "Baloo 2",system-ui,sans-serif;margin:.5rem 0}
+p{color:var(--cichy)}
+.gry{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.5rem;margin:2.5rem 0}
+.kafel{display:flex;flex-direction:column;align-items:center;gap:.6rem;padding:2rem 1.25rem;border-radius:2rem;border:3px solid var(--ramka);color:var(--tekst);text-decoration:none;transition:transform .15s,border-color .15s}
+.kafel:hover{transform:translateY(-6px);border-color:var(--akcent)}
+.kafel:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible{outline:4px solid var(--akcent);outline-offset:3px}
+.saper{background:var(--saper)}.pasjans{background:var(--pasjans)}
+.kafel svg{width:9rem;height:9rem}
+.kafel strong{font:800 2rem/1.2 "Baloo 2",system-ui,sans-serif}
+.graj{margin-top:.5rem;background:var(--tekst);color:var(--tlo);font-weight:800;border-radius:99px;padding:.6rem 2rem}
+@media (prefers-reduced-motion:reduce){.kafel{transition:none}}
+</style>
+</head>
+<body>
+<div class="gora"><button id="motyw" type="button">☀️ Tryb jasny</button></div>
+<main>
+<svg class="golab" viewBox="0 0 120 100" aria-hidden="true">
+<path d="M8 62 34 52l20 30z" fill="#6c7396"/>
+<ellipse cx="62" cy="62" rx="34" ry="24" fill="#9aa2c4"/>
+<path d="M70 54Q70 24 82 20l16 14Q98 58 82 68z" fill="#4fae96"/>
+<path d="M72 46q12 10 25 0-1 14-11 19z" fill="#8c68c4"/>
+<circle cx="87" cy="25" r="15" fill="#9aa2c4"/>
+<path d="m100 21 16 8-15 4z" fill="#ffb4a2"/>
+<circle cx="91" cy="23" r="4" fill="#ff8a3d"/><circle cx="91" cy="23" r="2" fill="#171a2b"/>
+<path d="M36 56q28-10 46 10-22 20-46-10" fill="#6c7396"/>
+<path d="M58 85v12m16-13v13" stroke="#e8705f" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<h1>Gołębiowe centrum gier</h1>
+<p>Wybierz grę. Otworzy się w nowej karcie.</p>
+<div class="gry">
+<a class="kafel saper" href="https://golebisaper.onrender.com/" target="_blank" rel="noopener">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<g fill="#f1f0fa"><rect x="4" y="4" width="28" height="28" rx="6"/><rect x="36" y="4" width="28" height="28" rx="6"/><rect x="68" y="4" width="28" height="28" rx="6"/><rect x="4" y="36" width="28" height="28" rx="6"/><rect x="68" y="36" width="28" height="28" rx="6"/><rect x="4" y="68" width="28" height="28" rx="6"/><rect x="36" y="68" width="28" height="28" rx="6"/><rect x="68" y="68" width="28" height="28" rx="6"/><rect x="36" y="36" width="28" height="28" rx="6"/></g>
+<circle cx="50" cy="50" r="9" fill="#171a2b"/><path d="M50 37v26M37 50h26M41 41l18 18M59 41 41 59" stroke="#171a2b" stroke-width="3"/>
+<path d="M14 27V9l15 6-15 6" fill="#e8705f" stroke="#171a2b" stroke-width="2"/>
+<g font-family="sans-serif" font-weight="800" font-size="20" text-anchor="middle"><text x="50" y="25" fill="#2457c5">1</text><text x="82" y="57" fill="#1d7a45">2</text></g>
+</svg>
+<strong>Gołębiowy saper</strong>
+<span>Omiń miny i odkryj planszę.</span>
+<span class="graj">Zagraj w sapera</span>
+</a>
+<a class="kafel pasjans" href="https://vkamix11.github.io/golebiowypasjans/" target="_blank" rel="noopener">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<g stroke="#171a2b" stroke-width="2" fill="#f1f0fa"><rect x="12" y="18" width="44" height="64" rx="6" transform="rotate(-14 34 50)"/><rect x="44" y="18" width="44" height="64" rx="6" transform="rotate(14 66 50)"/><rect x="28" y="12" width="44" height="66" rx="6"/></g>
+<path d="M50 29c-22 17-17 34-2 25l-5 12h14l-5-12c15 9 20-8-2-25z" fill="#171a2b"/>
+</svg>
+<strong>Gołębiowy pasjans</strong>
+<span>Ułóż karty na spokojnie.</span>
+<span class="graj">Zagraj w pasjansa</span>
+</a>
+</div>
+</main>
+<script>
+const h=document.documentElement,b=document.getElementById('motyw');
+function ustaw(m){h.dataset.motyw=m;b.textContent=m==='jasny'?'🌙 Tryb nocny':'☀️ Tryb jasny'}
+let m='ciemny';try{m=localStorage.getItem('motyw')||m}catch(e){}
+ustaw(m);
+b.onclick=()=>{const n=h.dataset.motyw==='jasny'?'ciemny':'jasny';ustaw(n);try{localStorage.setItem('motyw',n)}catch(e){}};
+</script>
+</body>
+</html>
